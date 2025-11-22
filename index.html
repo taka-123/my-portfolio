@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ポートフォリオサイト">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="#home"><span class="code-symbol">&lt;</span>Portfolio<span class="code-symbol">/&gt;</span></a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">ホーム</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">スキル</a></li>
+                    <li><a href="#projects">プロジェクト</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="メニューを開く">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="code-prompt">$</span> echo "こんにちは、<span class="highlight">tf</span>です"
+            </h1>
+            <p class="hero-subtitle"><span class="code-symbol">//</span> Web Developer</p>
+            <p class="hero-description">クリエイティブなソリューションで、ユーザー体験を向上させます</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">プロジェクトを見る</a>
+                <a href="#contact" class="btn btn-secondary">お問い合わせ</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Aboutセクション -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        ここにあなたの自己紹介や経歴を記載してください。
+                        あなたの専門分野、経験、そして情熱について説明しましょう。
+                    </p>
+                    <p>
+                        技術への興味や、どのようなプロジェクトに取り組んできたか、
+                        今後の目標などを記述すると良いでしょう。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- スキルセクション -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">スキル</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-prompt">$</span>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-content">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-prompt">$</span>
+                        <h3>Design</h3>
+                    </div>
+                    <div class="skill-content">
+                        <span class="skill-tag">UI/UX</span>
+                        <span class="skill-tag">Responsive</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-prompt">$</span>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-content">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Terminal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- プロジェクトセクション -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">プロジェクト</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">画像</div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-prompt">$</span>
+                            <h3>プロジェクト名 1</h3>
+                        </div>
+                        <p>プロジェクトの説明をここに記載します。使用した技術や特徴などを説明しましょう。</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">デモを見る</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">画像</div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-prompt">$</span>
+                            <h3>プロジェクト名 2</h3>
+                        </div>
+                        <p>プロジェクトの説明をここに記載します。使用した技術や特徴などを説明しましょう。</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">デモを見る</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">画像</div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-prompt">$</span>
+                            <h3>プロジェクト名 3</h3>
+                        </div>
+                        <p>プロジェクトの説明をここに記載します。使用した技術や特徴などを説明しましょう。</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">デモを見る</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- コンタクトセクション -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">お問い合わせ</h2>
+            <div class="contact-content">
+                <p class="contact-description">
+                    お仕事のご依頼やご質問がございましたら、お気軽にお問い合わせください。
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:your.email@example.com" class="contact-link">
+                        <span class="contact-icon">📧</span>
+                        Email
+                    </a>
+                    <a href="https://github.com/yourusername" class="contact-link" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">🐙</span>
+                        GitHub
+                    </a>
+                    <a href="https://twitter.com/yourusername" class="contact-link" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">🐦</span>
+                        Twitter
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
